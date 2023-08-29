@@ -1,0 +1,359 @@
+<script lang="ts" setup>
+// import ProjectLessonChip from "@/components/ProjectLessonChips/ProjectLessonChip.vue";
+import ProjectOverviewDescription from "@/components/ProjectOverviewDescription/ProjectOverviewDescription.vue";
+import { useRouter } from "vue-router";
+import { NTabs, NTabPane } from "naive-ui";
+import { reactive, computed } from "vue";
+import { useRoute } from "vue-router";
+
+//composition api for route and router
+const route = useRoute();
+const router = useRouter();
+
+//get the project id from localstorage
+const projectid = JSON.stringify(localStorage.getItem("projectId"));
+
+//Tab toggle state (false by default)
+const tabState = reactive({
+    disabled: true
+})
+
+//Action for enabling the lesson tab.
+const toggleTab =  () => {
+    tabState.disabled = false;
+}
+
+//select route
+async function selectRoute(path: string) {
+    await router.push(path);
+}
+
+const goBack = () => {
+    router.go(-1);
+};
+
+//static project overview data
+const projectsOverview: Array<any> = [{
+    projectOverviewId: "1",
+    overviewTab: {
+        lessons: 1,
+        interest: "Creative Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to use the <canvas> element and JavaScript to draw a triangle.",
+        scaffoldingMethod: "Pair programming/peer instruction",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML5 Canvas",
+            "CSS",
+            "JavaScript"
+        ],
+        colorScheme: {
+            Background: "#E6C905",
+            Wrapper: "#485461",
+            thirdColor: "#503CD1",
+            fourthColor: "#F33D13"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: "2",
+    overviewTab: {
+        lessons: 1,
+        interest: "Creative Programming",
+        duration: "30",
+        learningObjectives: "After developing this project, learners will learn to use the <canvas> element and javascript to draw a Square.",
+        scaffoldingMethod: "Pair programming/peer instruction",
+        projectHeroImageLarge: "https://res.cloudinary.com/cprojects/image/upload/v1669036042/TeachComp/shapes/Square_d8x5e6.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)"
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "html",
+            "css",
+            "javascript",
+            "client application (browser)"
+        ],
+        colorScheme: {
+            Background: "#E6C905",
+            Wrapper: "#485461",
+            thirdColor: "#503CD1",
+            fourthColor: "#F33D13"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: "3",
+    overviewTab: {
+        lessons: 1,
+        interest: "Creative Programming",
+        duration: "30",
+        learningObjectives: "After developing this project, learners will learn to use the <canvas> element and javascript to draw a Circle.",
+        scaffoldingMethod: "Pair programming/peer instruction",
+        projectHeroImageLarge: "https://res.cloudinary.com/cprojects/image/upload/v1669036042/TeachComp/shapes/circle_bqm5ox.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)"
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "html",
+            "css",
+            "javascript",
+            "client application (browser)"
+        ],
+        colorScheme: {
+            Background: "#E6C905",
+            Wrapper: "#485461",
+            thirdColor: "#503CD1",
+            fourthColor: "#F33D13"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: "4",
+    overviewTab: {
+        lessons: 1,
+        interest: "Creative Programming",
+        duration: "45 min",
+        learningObjectives: "After developing this project, learners will learn to use the <canvas> element and JavaScript to create a Hamburger.",
+        scaffoldingMethod: "Pair programming/peer instruction",
+        projectHeroImageLarge: "Hamburger-banner.png",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)"
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML5 Canvas",
+            "CSS",
+            "JavaScript",
+        ],
+        colorScheme: {
+            Background: "#E6C905",
+            Wrapper: "#485461",
+            thirdColor: "#503CD1",
+            fourthColor: "#F33D13"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: "5",
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "20 min",
+        learningObjectives: "After developing this project, learners will learn to add the H1-H6 tags to a Web page.",
+        scaffoldingMethod: "Pair programming/peer instruction",
+        projectHeroImageLarge: "H-Tags-banner.png",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+            "CSS",
+        ],
+        colorScheme: {
+            Background: "#E6C905",
+            Wrapper: "#485461",
+            thirdColor: "#503CD1",
+            fourthColor: "#F33D13"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+}]
+
+//computed values
+// const projectoverviewchips = computed(() => projectsOverview.filter((value) => value.projectOverviewId == route.params.projectid).map(val => val.lessonsTab.lessonChips)[0])
+const projectoverviewdescription = computed(() =>  projectsOverview.filter((value) => value.projectOverviewId == route.params.projectid).map(val => val.overviewTab));
+
+</script>
+
+<template>
+
+  <div  v-for="(value, index) in projectoverviewdescription" style="margin-bottom: 16px" :key="index"  class="">
+    <div title="Tab Header Image"  class="tab-header-image" :style="{ backgroundImage: `url(${require('@/assets/images/banners-thumbnails/' + value.projectHeroImageLarge)})` }"></div>
+    <NTabs size="large" type="line" animated class="">   
+        <NTabPane name="overview" tab="Project Overview" class="tab">
+            <ProjectOverviewDescription 
+                :learningObjectives="value.learningObjectives" 
+                :scaffoldingMethod="value.scaffoldingMethod" 
+                :projectRequirements="value.projectRequirements"
+                :project-technologies="value.projectTechnologies"
+                :lessons="value.lessons"
+                :interest="value.interest"
+                :duration="value.duration"   
+                :key="index" 
+            />
+           
+            <div class="start-lesson">
+                 <button  @click="selectRoute('/projects/steps/')" class="lesson-btn">Start Project</button>
+            </div>
+
+            <div>
+                 <button  @click="selectRoute('/')" class="back-btn"> Back</button>
+            </div> 
+        </NTabPane> 
+        <!-- <NTabPane :disabled="tabState.disabled" name="lessons" tab="Lessons" class="projectLessonTab tab">  
+            <ProjectLessonChip v-for="(value, index) in projectoverviewchips" :lesson-chip-title="value.lessonChipTitle" :lesson-chip-background-color="value.lessonChipBackgroundColor" :lesson-selected-project-overview-id="projectid"  :lesson-chip-id="value.lessonChipId" :key="index"/>
+        </NTabPane> -->
+    </NTabs>
+  </div>
+</template>
+<style scoped>
+.allTabs {
+    height: 100%;
+    position: relative;
+}
+
+.tab-header-image {
+    padding: 105px;
+    position: relative;
+    background-position-x: center;
+    background-position-y: top;
+}
+.projectLessonTab {
+    display: flex;
+    justify-content: center;
+    vertical-align: middle;
+    gap: 30px;
+    flex-wrap: wrap;
+    position: relative;
+}
+.lesson-btn {
+    background-color: #05E6C9;
+    border-radius: 45px;
+    padding: 8px;
+    width: 150px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 300;
+    color: #121212;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease 0s;
+    cursor: pointer;
+    outline: none;
+}
+.lesson-btn:hover {
+   background-color: #9700a3;
+   box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+   color: #fff;
+   transform: translateY(-7px);
+}
+.start-lesson {
+   float: right;
+   margin-right: 40px;
+   
+}
+
+.back-btn {
+    border: 2px solid #05E6C9;
+    margin-left: 20px;
+    width: 120px;
+    height: 40px;
+    border-radius: 40px;
+}
+</style>

@@ -1,0 +1,1 @@
+export const local_Storage_Theme_Key = "teachcomp-ui-theme";
