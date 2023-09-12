@@ -33,6 +33,7 @@
     "codemirror-editor-vue3": "^2.1.7",
     "core-js": "^3.6.5",
     "dayjs": "^1.11.2",
+    "dexie": "^3.2.4",
     "electron-log": "^4.4.1",
     "electron-packager": "^16.0.0",
     "electron-store": "^8.0.0",

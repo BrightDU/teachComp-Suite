@@ -19,7 +19,8 @@ export default createStore({
         },
         isUserLogged: false,
         projectLevel: "beginner",
-        route: ""
+        route: "",
+        projectid: 0,
     },
     mutations: {
         setIsUserLogged(state, args) {
@@ -30,6 +31,9 @@ export default createStore({
         },
         setRoute(state, args){
             state.route = args
+        },
+        setProjectId(state, args){
+            state.projectid = args
         }
     },
     actions: {
@@ -41,6 +45,9 @@ export default createStore({
         },
         changeRoute(context, args){
             context.commit('setRoute', args);
+        },
+        changeProjectId(context, args){
+            context.commit('setProjectId', args);
         }
     },
     modules: {

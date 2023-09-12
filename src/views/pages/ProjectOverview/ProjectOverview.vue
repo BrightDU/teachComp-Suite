@@ -2,9 +2,12 @@
 // import ProjectLessonChip from "@/components/ProjectLessonChips/ProjectLessonChip.vue";
 import ProjectOverviewDescription from "@/components/ProjectOverviewDescription/ProjectOverviewDescription.vue";
 import { useRouter } from "vue-router";
-import { NTabs, NTabPane } from "naive-ui";
+import { NTabs, NTabPane, useMessage } from "naive-ui";
 import { reactive, computed } from "vue";
 import { useRoute } from "vue-router";
+
+
+const message = useMessage();
 
 //composition api for route and router
 const route = useRoute();
@@ -32,9 +35,13 @@ const goBack = () => {
     router.go(-1);
 };
 
+const comingSoon = () => { 
+    message.success("Coming Soon!");
+}
+
 //static project overview data
 const projectsOverview: Array<any> = [{
-    projectOverviewId: "1",
+    projectOverviewId: 1,
     overviewTab: {
         lessons: 1,
         interest: "Creative Programming",
@@ -174,7 +181,7 @@ const projectsOverview: Array<any> = [{
         ]
     }
 },{
-    projectOverviewId: "4",
+    projectOverviewId: 4,
     overviewTab: {
         lessons: 1,
         interest: "Creative Programming",
@@ -220,7 +227,7 @@ const projectsOverview: Array<any> = [{
         ]
     }
 },{
-    projectOverviewId: "5",
+    projectOverviewId: 5,
     overviewTab: {
         lessons: 1,
         interest: "Web Programming",
@@ -293,6 +300,10 @@ const projectoverviewdescription = computed(() =>  projectsOverview.filter((valu
                  <button  @click="selectRoute('/projects/steps/')" class="lesson-btn">Start Project</button>
             </div>
 
+            <div class="start-lesson">
+                 <button  @click="comingSoon()" class="video-btn">Watch Video</button>
+            </div>
+
             <div>
                  <button  @click="selectRoute('/')" class="back-btn"> Back</button>
             </div> 
@@ -323,10 +334,13 @@ const projectoverviewdescription = computed(() =>  projectsOverview.filter((valu
     flex-wrap: wrap;
     position: relative;
 }
+
+
 .lesson-btn {
     background-color: #05E6C9;
     border-radius: 45px;
     padding: 8px;
+    height: 45px;
     width: 150px;
     text-transform: uppercase;
     letter-spacing: 1.5px;
@@ -337,6 +351,22 @@ const projectoverviewdescription = computed(() =>  projectsOverview.filter((valu
     cursor: pointer;
     outline: none;
 }
+.video-btn {
+    background-color: #FADF24;
+    border-radius: 45px;
+    padding: 8px;
+    height: 45px;
+    width: 150px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 300;
+    color: #121212;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease 0s;
+    cursor: pointer;
+    outline: none;
+}
+
 .lesson-btn:hover {
    background-color: #9700a3;
    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);

@@ -10,7 +10,7 @@ const pathSelected = ref("");
 
 
 const project = defineProps({  
-    projectId: String,
+    projectId: Number,
     projectTitleColor: String,
     projectTitle: String,
     projectCategory: String,
@@ -25,7 +25,8 @@ async function selectRoute(path: string, projectid: any) {
     pathSelected.value = path;
     // localStorage.setItem("pathSelected", path);
     // localStorage.setItem("UnRoutePageSelected", "false");
-    localStorage.setItem('projectId', projectid); //stores project id to localstorage
+    //localStorage.setItem('projectId', projectid); //stores project id to localstorage
+    store.dispatch("changeProjectId", projectid);
     await router.push(path);
 }
 

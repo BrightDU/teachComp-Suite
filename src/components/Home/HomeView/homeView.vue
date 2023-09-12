@@ -22,7 +22,7 @@ const selectedOption = ref("");
 
 const projectDetails: Array<any> = [
 {
-    projectId: "1",
+    projectId: 1,
     projectTitleColor: "#E6C905",
     projectTitle: "Triangle",
     projectCategory: "web-programming",
@@ -50,7 +50,7 @@ const projectDetails: Array<any> = [
 //     projectDescription: "Learn how to create a Circle shape using HTML5 Canvas and JavaScript."
 // }, 
 {
-    projectId: "4",
+    projectId: 4,
     projectTitleColor: "#E6C905",
     projectTitle: "Hamburger",
     projectCategory: "creative-programming",
@@ -60,7 +60,7 @@ const projectDetails: Array<any> = [
     projectDescription: "Learn how to create a Hamburger using HTML5 Canvas and JavaScript."
 },
 {
-    projectId: "5",
+    projectId: 5,
     projectTitleColor: "#E6C905",
     projectTitle: "H-Tags",
     projectCategory: "web-programming",

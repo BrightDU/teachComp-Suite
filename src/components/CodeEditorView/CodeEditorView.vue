@@ -1,7 +1,8 @@
 <script lang="ts" setup>
+import Dexie from 'dexie';
 import { ref } from "vue";
 import {  watch } from "@vue/runtime-core";
-
+// const db  = require("../../dexie.config");
 // import 'codemirror/lib/codemirror.css'
 // import 'codemirror/theme/material.css'
 // import 'codemirror/mode/xml/xml'
@@ -11,8 +12,9 @@ import {  watch } from "@vue/runtime-core";
 // import CodeEditor from "@/components/CodeEditor/CodeEditor.vue";
 // import ProjectSteps  from "@/components/ProjectSteps/ProjectSteps.vue";
 import Device from "@/components/devices/devices.vue";
-import { NPopconfirm, NTabs, NTabPane, NCode, NIcon } from "naive-ui";
-import { BackToTop } from "@vicons/carbon";
+import { NPopconfirm, NTabs, NTabPane, NCode } from "naive-ui";
+// import { BackToTop } from "@vicons/carbon";
+import { useStore } from "vuex";
 import { useRouter } from "vue-router";
 //import Codemirror from "codemirror-editor-vue3";
 import { ipcRenderer } from "electron";
@@ -27,7 +29,7 @@ import { ipcRenderer } from "electron";
 //data
 const ProjectStepsById: Array<any> = [
         {
-            projectId: "1",
+            projectId: 1,
             generalInstruction: "Type the provided codes below into their respective #TODO sections of the index.html, index.css, and index.js files in the Sign-Up starter folder.We would use the <form>, <input>, <button>, <span>, <h1> and <a> elements to Create the Application Interface.",
             steps: [
                 {
@@ -287,7 +289,7 @@ const ProjectStepsById: Array<any> = [
                 }
             ]
         },{
-            projectId: "4",
+            projectId: 4,
             generalInstruction: "Type the provided codes below into their respective #TODO sections of the index.html, index.css, and index.js files in the Sign-Up starter folder.We would use the <form>, <input>, <button>, <span>, <h1> and <a> elements to Create the Application Interface.",
             steps: [
                 {
@@ -458,7 +460,7 @@ const ProjectStepsById: Array<any> = [
                 }
             ]
         },{
-            projectId: "5",
+            projectId: 5,
             generalInstruction: "Type the provided codes below into their respective #TODO sections of the index.html, index.css, and index.js files in the Sign-Up starter folder.We would use the <form>, <input>, <button>, <span>, <h1> and <a> elements to Create the Application Interface.",
             steps: [
                 {
@@ -565,32 +567,70 @@ const ProjectStepsById: Array<any> = [
             ]
         }
     ];
- 
-// const template = "<!DOCTYPE html><html><body></body></html>"
+
     
+// Create a new Dexie database instance
+const db = new Dexie('TeachCompDB');
+
+
+db.version(2).stores({ 
+    users: '++id, name, email',
+    tasks: '++id, title, completed, userId',
+    projectCodeTable: '++id, activeCode, projectId' 
+});
+
+const store = useStore();
 const router = useRouter();
-let code = ref(localStorage.getItem('saveCode')) //get last saved code for this project and populate the state
-let projectid = ref(localStorage.getItem("projectId"));
+let code = ref(localStorage.getItem('saveCode')); //get last saved code for this project and populate the state
+//let projectid = localStorage.getItem("projectId");
 let activeCard = ref(0);
-let allCode: Record<string, any> = [{id: "1", code: "SODMEOF"}, {id: "2", code: "XHGMKADLF"}, {id: "3", code: 'ASDFGHJK'}];
-
-//let formattedCode = code? '<script><' + '/script>':''
-
-// allCode.push({
-//     id: projectid.value,
-//     code: code.value
-// })
 
 
-//watches the code state for changes, then persists the latest change
+//watches the code state for changes, then persists the latest change to it's project id
  watch(code, () => {
+
     if(code.value){
+
+        //retrieve code by projectId
+        db._allTables.projectCodeTable.where('projectId').equals(store.state.projectid).first()
+        .then(project => {
+            if (project) {
+            const projectCode = project.activeCode;
+            console.log(`Project code for project ID ${store.state.projectid}: ${projectCode}`);
+            } else {
+            console.log('Project not found');
+            }
+        })
+        .catch(error => {
+            console.error('Error retrieving project code:', error);
+        });
+
+        //save into database table
+        db._allTables.projectCodeTable.add({activeCode: JSON.stringify(code.value), projectId: store.state.projectid})
+        .then(id => {
+            console.log(`Project code with ID ${id} saved successfully`);
+        })
+        .catch(error => {
+            console.error('Error saving project code:', error);
+        });
+
         
-        // allCode.push({
-        //     id: projectid.value,
-        //     code: code.value
-        // })
-        localStorage.setItem("saveCode", code.value);
+        
+        //get the active project id from localStorage, whose code is active
+        //let activeProjectId = localStorage.getItem("projectId");
+        //console.log(activeProjectId);
+        //console.log(code);
+
+        //store the code change to the database, using it's activeProjectId
+        // Storing projectCodeData
+        //db._allTables.projectCode.add(projectCodeTableData);
+
+        //retreive the stored data
+        // const getSavedCodeById = db._allTables.projectCodeTable.get(1).then(result => {
+        //     console.log(result.value);
+        // });
+        
+        // localStorage.setItem("saveCode", code.value);
         //console.log(localStorage.getItem('saveCode'));
 
 //         //create an object
@@ -599,26 +639,14 @@ let allCode: Record<string, any> = [{id: "1", code: "SODMEOF"}, {id: "2", code: 
 //             code: code.value
 //         })
 
-//         console.log(allCode);
-//         // allCode.filter((val, index) => {
-//         //     //find the projectid's match inside the store and update it's code
-//         //     if(val === projectid){
-//         //         //update code state with current
 
-//         //     }else {
-//         //         //create a new entry for the projectid and the current code
-//         //     }
-//         // });
-
-//         //Persist code using localstorage
-//         //localStorage.setItem("code", allCode); 
     }
 })
 
 
-ipcRenderer.on("fetchCode", (event, payload) => {
-    console.log(payload.code);        
-});
+// ipcRenderer.on("fetchCode", (event, payload) => {
+//     console.log(payload.code);        
+// });
 
 //functions that returns the code to be rendered based on the project' id. Runs once on component mounted
 // const renderCodeByProjectId = (id: string) => {
@@ -661,7 +689,7 @@ const cmOptions = {
 
 
 //find where route.id === steps.id, and retrieve the steps for that project
-const getProjectById = ProjectStepsById.filter(project => project.projectId === projectid.value);
+const getProjectById = ProjectStepsById.filter(project => project.projectId === store.state.projectid);
 const goBack = () => {
     router.go(-1);
 };
