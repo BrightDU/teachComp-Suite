@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import Dexie from 'dexie';
-import { ref } from "vue";
+import { onMounted, ref } from "vue";
 import {  watch } from "@vue/runtime-core";
 // const db  = require("../../dexie.config");
 // import 'codemirror/lib/codemirror.css'
@@ -581,8 +581,8 @@ db.version(2).stores({
 
 const store = useStore();
 const router = useRouter();
-let code = ref(localStorage.getItem('saveCode')); //get last saved code for this project and populate the state
-//let projectid = localStorage.getItem("projectId");
+// let code = ref(localStorage.getItem('saveCode'));
+let code = ref(); //get last saved code for this project and populate the state
 let activeCard = ref(0);
 
 
@@ -590,89 +590,54 @@ let activeCard = ref(0);
  watch(code, () => {
 
     if(code.value){
+        //update code for a projectid, using transaction to make it atomic
+        db.transaction('rw', db._allTables.projectCodeTable, async () => {
+            // Check if the project with the specified ID exists
+            const projectToUpdate = await db._allTables.projectCodeTable.where('projectId').equals(store.state.projectid).first();
 
-        //retrieve code by projectId
-        db._allTables.projectCodeTable.where('projectId').equals(store.state.projectid).first()
-        .then(project => {
-            if (project) {
-            const projectCode = project.activeCode;
-            console.log(`Project code for project ID ${store.state.projectid}: ${projectCode}`);
+            if (projectToUpdate) {
+                // Update the code of the project
+                projectToUpdate.activeCode = code.value;
+                
+                // Use .put() to update the project in the 'projects' table
+                await db._allTables.projectCodeTable.put(projectToUpdate, store.state.projectid);
+                console.log(`Project with ID ${store.state.projectid} updated successfully.`);
             } else {
-            console.log('Project not found');
+                console.log(`Project with ID ${store.state.projectid} not found. Creating a new entry for it`);
+                 //save a new code into database table
+                db._allTables.projectCodeTable.add({activeCode: JSON.stringify(code.value), projectId: store.state.projectid})
+                .then(id => {
+                    console.log(`Project code with ID ${id} created successfully.`);
+                })
+                .catch(error => {
+                    console.error('Error creating project code:', error);
+                });
             }
         })
         .catch(error => {
-            console.error('Error retrieving project code:', error);
+            console.error('Error updating project code:', error);
         });
-
-        //save into database table
-        db._allTables.projectCodeTable.add({activeCode: JSON.stringify(code.value), projectId: store.state.projectid})
-        .then(id => {
-            console.log(`Project code with ID ${id} saved successfully`);
-        })
-        .catch(error => {
-            console.error('Error saving project code:', error);
-        });
-
-        
-        
-        //get the active project id from localStorage, whose code is active
-        //let activeProjectId = localStorage.getItem("projectId");
-        //console.log(activeProjectId);
-        //console.log(code);
-
-        //store the code change to the database, using it's activeProjectId
-        // Storing projectCodeData
-        //db._allTables.projectCode.add(projectCodeTableData);
-
-        //retreive the stored data
-        // const getSavedCodeById = db._allTables.projectCodeTable.get(1).then(result => {
-        //     console.log(result.value);
-        // });
-        
-        // localStorage.setItem("saveCode", code.value);
-        //console.log(localStorage.getItem('saveCode'));
-
-//         //create an object
-//         allCode.push({
-//             id: projectid.value,
-//             code: code.value
-//         })
-
 
     }
 })
 
 
-// ipcRenderer.on("fetchCode", (event, payload) => {
-//     console.log(payload.code);        
-// });
-
-//functions that returns the code to be rendered based on the project' id. Runs once on component mounted
-// const renderCodeByProjectId = (id: string) => {
-//     let holdCodeToRender = JSON.parse('localStorage.getItem("allCode")', (key, value) => {
-
-//         //console.log(holdCodeToRender);
-//         // if(value.id == projectid){
-//         //     //set state with code from this matched object
-
-//         // }else {
-//         //     //create  a new entry for the new project id and it's code
-
-//         // }
-//     });
-
-//     //return holdCodeToRender;
-// }
-
-//receives the persisted data ad updates the state
-// onMounted(() => {
-       // ipcRenderer.on("getCode", (event, payload) => {
-        
-    // });
-
-    //ipcRenderer.send("getCode");
-// })
+//receives the persisted data and updates the state on component mount
+onMounted(() => {
+    //retrieve code by projectId
+    db._allTables.projectCodeTable.where('projectId').equals(store.state.projectid).first()
+    .then(project => {
+        if (project) {
+        code.value = project.activeCode;
+            console.log(`Project code for project ID ${store.state.projectid}: is ${code.value}`);
+        } else {
+            console.log('Project not found');
+        }
+    })
+    .catch(error => {
+        console.error('Error retrieving project code:', error);
+    });
+})
        
 
 const cmOptions = {
