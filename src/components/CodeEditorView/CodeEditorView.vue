@@ -573,10 +573,11 @@ const ProjectStepsById: Array<any> = [
 const db = new Dexie('TeachCompDB');
 
 
-db.version(3).stores({ 
+db.version(4).stores({ 
     users: '++id, name, email',
     tasks: '++id, title, completed, userId',
-    projectCodeTable: '++id, activeCode, projectId' 
+    projectCodeTable: '++id, activeCode, projectId',
+    projectSteps: '++id, projectId, stepNo, componentName, completed, stepDescription' 
 });
 
 const store = useStore();
@@ -693,7 +694,7 @@ const completionPercentage = () => {
                 <button class="control-button" @click="nextCard()"> Next Step</button>
                 <!-- <button class="control-button" @click="clearCode"> Clear Code</button> -->
             </div>
-            
+            <button class="control-button" @click="nextCard()">Mark as completed</button>
             <div
                 v-for="(step, index) in getProjectById[0].steps"
                 :key="index"

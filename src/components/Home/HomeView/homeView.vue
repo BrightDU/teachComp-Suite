@@ -24,10 +24,182 @@ const projectDetails: Array<any> = [
 {
     projectId: 1,
     projectTitleColor: "#E6C905",
+    projectTitle: "About-Me Webpage",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 1",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a simple 'About-Me' Webpage using HTML tags."
+},{
+    projectId: 2,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Image Gallery",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 2",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a simple 'Image Gallery' App using HTML tags."
+},{
+    projectId: 3,
+    projectTitleColor: "#E6C905",
+    projectTitle: "HTML links",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 3",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to add a link to a web page using HTML."
+},{
+    projectId: 4,
+    projectTitleColor: "#E6C905",
+    projectTitle: "HTML Table",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 4",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a table using HTML."
+},{
+    projectId: 5,
+    projectTitleColor: "#E6C905",
+    projectTitle: "My Favorite Toys List (Unordered List)",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 5",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to an Unordered list of your favourite toys using HTML."
+},{
+    projectId: 6,
+    projectTitleColor: "#E6C905",
+    projectTitle: "My Friend's List (Ordered List)",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 6",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create an Ordered list of your friends using HTML."
+},{
+    projectId: 7,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Registration Form",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 7",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a Registration Form using HTML."
+},{
+    projectId: 8,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Survey Form",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 8",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a Survey Form using HTML."
+},{
+    projectId: 9,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Country Dropdown Selector",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 9",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a Country Dropdown selector using HTML."
+},{
+    projectId: 10,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Feedback form",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 10",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to create a feedback form using HTML."
+},{
+    projectId: 11,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your About-Me Webpage",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 11",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style the fonts and text of a web page with CSS."
+},{
+    projectId: 12,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your Image Gallery",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 12",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style an image gallery with CSS."
+},{
+    projectId: 13,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Decorate your link",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 13",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to CSS to decorate a link."
+},{
+    projectId: 14,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your Table",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 14",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style a Table with CSS."
+},{
+    projectId: 15,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your favorite toys list.",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 15",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style a list of items with CSS."
+},{
+    projectId: 16,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your Registration Form",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 16",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style form inputs with CSS."
+},{
+    projectId: 17,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your Survey Form",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 17",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style a form radio and check boxes with CSS."
+},{
+    projectId: 18,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your Country Dropdown Selector",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 18",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style an HTML option select with CSS."
+},{
+    projectId: 19,
+    projectTitleColor: "#E6C905",
+    projectTitle: "Style your Feedback Form",
+    projectCategory: "web-programming",
+    projectLevel: "beginner",
+    projectDay: "Day 19",
+    projectHeroImage: "Triangle-thumbnail.png",
+    projectDescription: "Learn how to style a form textarea with CSS."
+},
+{
+    projectId: 1,
+    projectTitleColor: "#E6C905",
     projectTitle: "Triangle",
     projectCategory: "web-programming",
     projectLevel: "intermediate",
-    projectDay: "Day 2",
+    projectDay: "Day 20",
     projectHeroImage: "Triangle-thumbnail.png",
     projectDescription: "Learn how to create a Triangle shape using HTML5 Canvas and JavaScript."
 },

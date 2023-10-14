@@ -44,6 +44,138 @@ const projectsOverview: Array<any> = [{
     projectOverviewId: 1,
     overviewTab: {
         lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to use the HTML <h1>, <h2>, <h3>, <h4>, <h5>, <h6>, and <p> tags to add headings and paragraphs to their web page.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 2,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to use the HTML <img /> tag to add image(s) to their webpage.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 3,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to use the HTML <a /> tag to add a link to their webpage.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 11,
+    overviewTab: {
+        lessons: 1,
         interest: "Creative Programming",
         duration: "30 min",
         learningObjectives: "After developing this project, learners will learn to use the <canvas> element and JavaScript to draw a triangle.",
