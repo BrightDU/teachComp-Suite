@@ -110,7 +110,7 @@ const projectDetails: Array<any> = [
     projectLevel: "beginner",
     projectDay: "Day 10",
     projectHeroImage: "Triangle-thumbnail.png",
-    projectDescription: "Learn how to create a feedback form using HTML."
+    projectDescription: "Learn how to create a feedback form using the HTML textarea tag."
 },{
     projectId: 11,
     projectTitleColor: "#E6C905",
@@ -177,7 +177,7 @@ const projectDetails: Array<any> = [
 },{
     projectId: 18,
     projectTitleColor: "#E6C905",
-    projectTitle: "Style your Country Dropdown Selector",
+    projectTitle: "Style your Dropdown Selector",
     projectCategory: "web-programming",
     projectLevel: "beginner",
     projectDay: "Day 18",
@@ -194,12 +194,12 @@ const projectDetails: Array<any> = [
     projectDescription: "Learn how to style a form textarea with CSS."
 },
 {
-    projectId: 1,
+    projectId: 20, 
     projectTitleColor: "#E6C905",
     projectTitle: "Triangle",
     projectCategory: "web-programming",
     projectLevel: "intermediate",
-    projectDay: "Day 20",
+    projectDay: "Day 1",
     projectHeroImage: "Triangle-thumbnail.png",
     projectDescription: "Learn how to create a Triangle shape using HTML5 Canvas and JavaScript."
 },
@@ -232,12 +232,12 @@ const projectDetails: Array<any> = [
     projectDescription: "Learn how to create a Hamburger using HTML5 Canvas and JavaScript."
 },
 {
-    projectId: 5,
+    projectId: 20,
     projectTitleColor: "#E6C905",
     projectTitle: "H-Tags",
     projectCategory: "web-programming",
     projectLevel: "beginner",
-    projectDay: "Day 1",
+    projectDay: "Day 20",
     projectHeroImage: "H-Tags-thumbnail.png",
     projectDescription: "Learn how to use the H tags to create a heading and subheading."
 }

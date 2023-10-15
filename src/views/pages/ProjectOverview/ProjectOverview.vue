@@ -173,7 +173,755 @@ const projectsOverview: Array<any> = [{
         ]
     }
 },{
+    projectOverviewId: 4,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create a table using the HTML table tags.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 5,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create an Unordered list using the <ul> tags.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 6,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create an Ordered list using the <ol> tags.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 7,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create web forms using the HTML Form tags.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 8,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create a survey form using the HTML form radio and checkbox types.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 9,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create a drop-down select list using the HTML select tags.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 10,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to create a feedback form using the HTML textarea tag.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
     projectOverviewId: 11,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style the About-Me Webpage they created earlier using CSS Font and Text styles.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 12,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style the image gallery they created earlier using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 13,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style the link on the Webpage they created earlier using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 14,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style an HTML table using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 15,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style an Unordered list using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 15,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style an Ordered list using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 16,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style a web form using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 17,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to apply CSS styles to a radio and checkbox.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 18,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style a drop-down list using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 19,
+    overviewTab: {
+        lessons: 1,
+        interest: "Web Programming",
+        duration: "30 min",
+        learningObjectives: "After developing this project, learners will learn to style a textarea element using CSS.",
+        scaffoldingMethod: "Personalized instruction and step-by-step guidance",
+        projectHeroImageLarge: "Triangle_banner.svg",
+        projectRequirements: [
+            "1 - Teachcomp code editor + Live Preview Screen (already built into the app)",
+        ],
+        features: [
+            "feature 1",
+            "feature 2",
+            "feature 3",
+        ],
+        guidelines: [
+            "1 - To start, find and un-zip the starter folder and select the 'sign-up-form' folder.",
+            "2 - Duplicate the project starter folder and give it a new name before starting, to enable other students to use the same project going forward. \n Note: You can name the duplicated starter folder with your name or group name to enable you to keep track of your progress and continue at a later time.",
+            "3 - Use your preferred code editor (VSCode is recommended) to open the starter project."
+        ],
+        projectTechnologies: [
+            "HTML",
+        ],
+        colorScheme: {
+            Background: "colorscheme1",
+            Wrapper: "colorscheme1",
+            thirdColor: "colorscheme1",
+            fourthColor: "colorscheme1"
+        },
+    }, 
+    lessonsTab: {
+        lessonChips: [{
+                lessonChipId: "1",
+                lessonChipTitle: "Lesson 1",
+                lessonChipBackgroundColor: "#898989"
+            },{
+                lessonChipId: "2",
+                lessonChipTitle: "Lesson 2",
+                lessonChipBackgroundColor: "#898989"
+            },
+        ]
+    }
+},{
+    projectOverviewId: 111,
     overviewTab: {
         lessons: 1,
         interest: "Creative Programming",
